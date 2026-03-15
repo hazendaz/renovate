@@ -13,7 +13,8 @@ export const defaultConfig = {
     '/(^|/|\\.)pom\\.xml$/',
     '/(^|/)pom\\.template\\.xml$/',
     '/^(((\\.mvn)|(\\.m2))/)?settings\\.xml$/',
-    '/(^|/)\\.mvn/extensions\\.xml$/',
+    '/(^|/)extensions\\.xml$/',
+    '/(^|/)site\\.xml$/',
   ],
 };
 
